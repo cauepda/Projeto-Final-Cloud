@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área de Clientes - Demay's Infra Company</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Demay's Infra Company</h1>
+            <h2>Área de Clientes - Conversão de Imagens</h2>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="upload-section">
+            <h3>Upload de Imagem</h3>
+            <div class="upload-area" id="uploadArea">
+                <input type="file" id="fileInput" accept="image/*" style="display: none;">
+                <div class="upload-placeholder">
+                    <p>Clique aqui ou arraste uma imagem</p>
+                    <small>Formatos suportados: JPEG, PNG, GIF, WebP (máx. 10MB)</small>
+                </div>
+            </div>
+            <button id="uploadBtn" class="btn btn-primary" disabled>Fazer Upload</button>
+            <div id="uploadStatus" class="status-message"></div>
+        </section>
+
+        <section class="images-section">
+            <h3>Suas Imagens</h3>
+            <button id="refreshBtn" class="btn btn-secondary">Atualizar Lista</button>
+            <div id="imagesList" class="images-grid">
+                <p>Carregando imagens...</p>
+            </div>
+        </section>
+
+        <section class="image-detail" id="imageDetail" style="display: none;">
+            <h3>Detalhes da Imagem</h3>
+            <div class="detail-content">
+                <div class="image-info">
+                    <h4 id="detailFilename"></h4>
+                    <p><strong>ID:</strong> <span id="detailId"></span></p>
+                    <p><strong>Tipo:</strong> <span id="detailType"></span></p>
+                    <p><strong>Tamanho:</strong> <span id="detailSize"></span></p>
+                    <p><strong>Chunks:</strong> <span id="detailChunks"></span></p>
+                </div>
+                <div class="base64-section">
+                    <h4>Código Base64</h4>
+                    <textarea id="base64Output" readonly placeholder="Carregando..."></textarea>
+                    <button id="copyBtn" class="btn btn-secondary">Copiar Base64</button>
+                </div>
+                <div class="image-preview">
+                    <h4>Preview</h4>
+                    <img id="previewImage" alt="Preview da imagem">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

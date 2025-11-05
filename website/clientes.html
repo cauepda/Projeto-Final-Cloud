@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área de Clientes - Demay's Infra Company</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Demay's Infra Company</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="empresa.html">Empresa</a></li>
+                <li><a href="grupo.html">Grupo</a></li>
+                <li><a href="clientes.html" class="active">Área de Clientes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="client-access">
+            <h2>Área de Clientes</h2>
+            <div class="content">
+                <p>Acesse nossa plataforma de conversão de imagens para Base64.</p>
+                
+                <div class="access-info">
+                    <h3>Funcionalidades Disponíveis</h3>
+                    <ul>
+                        <li>Upload seguro de imagens via URL pré-assinada</li>
+                        <li>Conversão automática para formato Base64</li>
+                        <li>Listagem de todas as suas imagens</li>
+                        <li>Visualização do código Base64 gerado</li>
+                        <li>Processamento escalável e de alta disponibilidade</li>
+                    </ul>
+                    
+                    <div class="access-button-container">
+                        <a href="http://demays-infra-alb-420781033.us-east-1.elb.amazonaws.com" target="_blank" class="cta-button">
+                            Acessar Plataforma
+                        </a>
+                        <p class="access-note">
+                            <small>Plataforma disponível 24/7 com alta disponibilidade</small>
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="technical-info">
+                    <h3>Informações Técnicas</h3>
+                    <div class="info-grid">
+                        <div class="info-card">
+                            <h4>Segurança</h4>
+                            <p>URLs pré-assinadas com expiração de 5 minutos</p>
+                        </div>
+                        <div class="info-card">
+                            <h4>Formatos Suportados</h4>
+                            <p>JPEG, PNG, GIF, WebP</p>
+                        </div>
+                        <div class="info-card">
+                            <h4>Tamanho Máximo</h4>
+                            <p>10MB por imagem</p>
+                        </div>
+                        <div class="info-card">
+                            <h4>Processamento</h4>
+                            <p>Conversão automática via AWS Lambda</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Demay's Infra Company. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        // Plataforma configurada e disponível
+        console.log('Demay\'s Client Area - Plataforma ativa');
+    </script>
+</body>
+</html>
